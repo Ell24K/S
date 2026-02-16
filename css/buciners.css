@@ -1,0 +1,29 @@
+.main {
+  display: none;
+}
+
+.loading-screen.hide {
+  display: none;
+}
+
+/* animasi transisi halus */
+.slide {
+  will-change: transform, opacity;
+}
+
+/* efek klik */
+.menu-btn:active, .audio-toggle:active, .btn-mulai:active {
+  transform: scale(0.95);
+}
+
+/* custom scroll */
+.slide::-webkit-scrollbar {
+  width: 4px;
+}
+.slide::-webkit-scrollbar-track {
+  background: rgba(255,255,255,0.1);
+}
+.slide::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.5);
+  border-radius: 4px;
+}

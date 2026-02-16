@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>❤</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ===== LOADING SCREEN ===== -->
+  <div class="loading" id="loading">
+    <canvas class="rainbow-canvas" id="rainbowCanvas"></canvas>
+    
+    <div class="loading-card">
+      <div class="character-walk">
+        <div class="bear-walk">🧸</div>
+        <div class="bunny-walk">🐰</div>
+        <div class="cat-walk">🐱</div>
+      </div>
+      
+      <h1 class="candy-title">
+        <span>S</span><span>a</span><span>l</span><span>s</span><span>a</span><span>b</span><span>i</span><span>l</span><span>a</span><span>a</span>
+        <span class="sparkle">💟</span>
+      </h1>
+      
+      <p class="candy-sub">the sweetest girl in the universe</p>
+      
+      <div class="progress-container">
+        <div class="progress-bar" id="loadingBar"></div>
+        <div class="progress-percent" id="loadingPercent">0%</div>
+      </div>
+      
+      <button class="enter-btn" id="enterBtn" disabled>
+        <span>Bukaa yu</span>
+        <span class="gift-emoji">🎁</span>
+      </button>
+    </div>
+    
+    <div class="floating-candies">
+      <span>🍬</span><span>🍭</span><span>🍫</span><span>🍩</span><span>🧁</span><span>🍪</span>
+    </div>
+  </div>
+
+  <!-- ===== MAIN APP ===== -->
+  <main class="app" id="app">
+    <canvas class="magic-canvas" id="magicCanvas"></canvas>
+    
+    <div class="butterfly butterfly1">🦋</div>
+    <div class="butterfly butterfly2">🦋</div>
+    <div class="butterfly butterfly3">🦋</div>
+    
+    <div class="rainbow"></div>
+
+    <div class="phone-frame">
+      
+
+      <div class="screen-page active" id="page0">
+        <div class="page-content">
+          <div class="crown">👑</div>
+          <h2 class="salsa-glow">Salsaaa</h2>
+          
+          <div class="magic-card">
+            <div class="calendar-3d">
+              <div class="calendar-top"></div>
+              <div class="calendar-body">
+                <div class="date-number" id="dateNumber">16</div>
+                <div class="date-month-year" id="dateMonthYear">Februari 2026</div>
+              </div>
+            </div>
+            
+            <div class="clock-digital" id="clockTime">14:30:45</div>
+            <div class="sweet-greeting" id="greetingText">Selamat Sore, Sayang 💗</div>
+          </div>
+          
+          <div class="love-counter">
+            <span>❤️</span>
+            <span class="counter-number" id="loveCount">1.234.567</span>
+            <span>❤️</span>
+          </div>
+          
+          <button class="explore-btn" id="exploreBtn">
+            <span>Coba pencet</span>
+            <span class="btn-arrow">→</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="screen-page" id="page1">
+        <div class="page-content">
+          <button class="back-btn" id="backTo0Btn">←</button>
+          <div class="page-icon">💕</div>
+          <h3 class="page-subtitle">Aku</h3>
+          <div class="photo-polaroid">
+            <div class="polaroid-frame">
+              <img src="gambar/gambar1.jpg" alt="Aku" loading="lazy">
+            </div>
+            <p class="caption">My istri nih bos😳</p>
+          </div>
+          <div class="message-cloud">
+            <p>Aku butuh kamu seperti jantung membutuhkan detak. Aku menginginkanmu seperti gurun mengharapkan hujan.</p>
+            <div class="cloud-tail"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="screen-page" id="page2">
+        <div class="page-content">
+          <button class="back-btn" id="backTo0Btn2">←</button>
+          <div class="page-icon">💗</div>
+          <h3 class="page-subtitle">Sayang</h3>
+          <div class="photo-polaroid">
+            <div class="polaroid-frame">
+              <img src="gambar/gambar2.jpg" alt="Sayang" loading="lazy">
+            </div>
+            <p class="caption">My fineshyt ⬆</p>
+          </div>
+          <div class="message-cloud">
+            <p>Aku menyayangimu bukan karena siapa dirimu, tapi karena apa yang terjadi saat aku bersamamu.</p>
+            <div class="cloud-tail"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Halaman 3: Kamu -->
+      <div class="screen-page" id="page3">
+        <div class="page-content">
+          <button class="back-btn" id="backTo0Btn3">←</button>
+          <div class="page-icon">💖</div>
+          <h3 class="page-subtitle">Kamu</h3>
+          <div class="photo-polaroid">
+            <div class="polaroid-frame">
+              <img src="gambar/gambar3.jpg" alt="Kamu" loading="lazy">
+            </div>
+            <p class="caption">My kisah akugue</p>
+          </div>
+          <div class="message-cloud">
+            <p>Aku selalu berharap dapat hadir di setiap mimpi indahmu. Aku akan selalu merindukanmu.</p>
+            <div class="cloud-tail"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="nav-dots">
+        <span class="nav-dot active" data-page="0"></span>
+        <span class="nav-dot" data-page="1"></span>
+        <span class="nav-dot" data-page="2"></span>
+        <span class="nav-dot" data-page="3"></span>
+      </div>
+
+      <button class="music-btn" id="musicBtn">🎵</button>
+      <audio id="bgMusic" loop preload="auto">
+        <source src="audio/audio.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

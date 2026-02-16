@@ -1,0 +1,218 @@
+/* Extra Small Devices (Phones) */
+@media (max-width: 480px) {
+  .loading-title {
+    font-size: 2.5em;
+  }
+  
+  .loading-content {
+    padding: 30px 20px;
+    margin: 0 15px;
+  }
+  
+  .btn-start {
+    padding: 12px 30px;
+    font-size: 1em;
+  }
+  
+  .page-title {
+    font-size: 2em;
+  }
+  
+  .image-wrapper {
+    width: 200px;
+    height: 200px;
+  }
+  
+  .message-card {
+    padding: 15px 20px;
+    max-width: 280px;
+  }
+  
+  .message-text {
+    font-size: 1em;
+  }
+  
+  .time-card {
+    padding: 25px 20px;
+    max-width: 280px;
+  }
+  
+  .greeting {
+    font-size: 1.3em;
+  }
+  
+  .time-display {
+    font-size: 2em;
+  }
+  
+  .ml1 {
+    font-size: 1.3em;
+  }
+  
+  .ml2 {
+    font-size: 1em;
+  }
+}
+
+/* Small to Medium Devices */
+@media (min-width: 481px) and (max-width: 768px) {
+  .loading-title {
+    font-size: 3em;
+  }
+  
+  .image-wrapper {
+    width: 220px;
+    height: 220px;
+  }
+  
+  .card-container {
+    max-width: 450px;
+  }
+  
+  .menu-open .page1 { transform: translateY(60px) scale(0.96); }
+  .menu-open .page2 { transform: translateY(120px) scale(0.92); }
+  .menu-open .page3 { transform: translateY(180px) scale(0.88); }
+  .menu-open .page4 { transform: translateY(240px) scale(0.84); }
+}
+
+/* Tablets */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .card-container {
+    max-width: 600px;
+  }
+  
+  .image-wrapper {
+    width: 280px;
+    height: 280px;
+  }
+  
+  .page-title {
+    font-size: 2.8em;
+  }
+}
+
+/* Landscape Mode */
+@media (max-height: 600px) and (orientation: landscape) {
+  .loading-content {
+    padding: 20px 40px;
+  }
+  
+  .loading-title {
+    font-size: 2.2em;
+    margin-bottom: 5px;
+  }
+  
+  .loading-sub {
+    margin-bottom: 15px;
+  }
+  
+  .floating-hearts {
+    bottom: 20px;
+  }
+  
+  .page-content {
+    padding: 60px 10px 10px;
+  }
+  
+  .image-wrapper {
+    width: 150px;
+    height: 150px;
+  }
+  
+  .message-card {
+    padding: 12px 18px;
+  }
+  
+  .message-text {
+    font-size: 0.95em;
+  }
+  
+  .menu-open .page1 { transform: translateY(50px) scale(0.95); }
+  .menu-open .page2 { transform: translateY(100px) scale(0.9); }
+  .menu-open .page3 { transform: translateY(150px) scale(0.85); }
+  .menu-open .page4 { transform: translateY(200px) scale(0.8); }
+}
+
+/* Large Screens */
+@media (min-width: 1200px) {
+  .card-container {
+    max-width: 700px;
+  }
+  
+  .image-wrapper {
+    width: 320px;
+    height: 320px;
+  }
+  
+  .page-title {
+    font-size: 3.2em;
+  }
+  
+  .message-card {
+    max-width: 450px;
+  }
+  
+  .message-text {
+    font-size: 1.2em;
+  }
+  
+  .time-card {
+    max-width: 450px;
+  }
+  
+  .greeting {
+    font-size: 1.8em;
+  }
+  
+  .time-display {
+    font-size: 3em;
+  }
+}
+
+/* Height-based adjustments */
+@media (max-height: 700px) {
+  .page-content {
+    justify-content: flex-start;
+    padding-top: 70px;
+  }
+  
+  .image-wrapper {
+    width: 180px;
+    height: 180px;
+  }
+  
+  .message-card {
+    padding: 12px 18px;
+  }
+}
+
+@media (min-height: 1000px) {
+  .page-content {
+    justify-content: center;
+  }
+  
+  .image-wrapper {
+    width: 350px;
+    height: 350px;
+  }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .loading-screen {
+    background: rgba(0, 0, 0, 0.3);
+  }
+  
+  .loading-content {
+    background: rgba(0, 0, 0, 0.2);
+  }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
